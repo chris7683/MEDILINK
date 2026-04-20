@@ -1,0 +1,11 @@
+export { authService } from './auth';
+export { adminService } from './admin';
+export type { PendingRegistration, ClinicRecord, DoctorRecord } from './admin';
+export { appointmentService } from './appointments';
+export { messageService } from './messages';
+export { patientService } from './patients';
+export { medicationService } from './medications';
+export { doseLogService } from './doseLogs';
+export { labService } from './labs';
+export { referralService } from './referrals';
+export { radiologyService } from './radiology';
